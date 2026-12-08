@@ -75,6 +75,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo (peblar-logo-orange.svg) from the header of https://peblar.com; no press kit or brand rules found; owner Prodrive Technologies NE B.V. read in https://peblar.com/disclaimer-copyright (general copyright clause, not aimed at logos). Old notice sentence replaced.
 - **Version 0.1.0 set by hand** in `package.json`, `package-lock.json`, the
   manifest and the `docker_image` tag (`ghcr.io/lm1lc3n7/gladys-peblar:0.1.0`);
   the first patch release gives 0.1.1. `test/manifest.test.js` checks the

@@ -38,5 +38,4 @@ SOFTWARE.
 The test fixtures (`test/fixtures/fakePeblar.js`) are shaped like the
 fixtures of peblar's tests; their values are made up.
 
-Peblar is a trademark of its owner. This project is not affiliated with,
-endorsed by or supported by Peblar.
+Peblar and its logo are trademarks of Prodrive Technologies NE B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Prodrive Technologies NE B.V.

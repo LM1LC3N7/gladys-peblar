@@ -10,6 +10,8 @@ with Peblar.**
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 
+Peblar and its logo are trademarks of Prodrive Technologies NE B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Prodrive Technologies NE B.V.
+
 ## How it works
 
 ```

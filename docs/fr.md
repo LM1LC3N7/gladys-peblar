@@ -8,6 +8,8 @@ réseau.
 > L'intégration parle à la borne comme la bibliothèque peblar (utilisée par
 > Home Assistant). Peblar peut changer son API lors d'une mise à jour.
 
+Peblar et son logo sont des marques de Prodrive Technologies NE B.V. Cette intégration est non officielle, sans lien avec Prodrive Technologies NE B.V. ni approuvée par Prodrive Technologies NE B.V.
+
 ## Ce que vous obtenez
 
 Un appareil par borne, avec :

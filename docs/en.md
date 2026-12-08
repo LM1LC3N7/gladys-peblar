@@ -7,6 +7,8 @@ Shows your **Peblar** EV charger (Rocksolid, Business) in Gladys through its
 > integration talks to the charger like the peblar library (used by Home
 > Assistant). Peblar may change its API with a firmware update.
 
+Peblar and its logo are trademarks of Prodrive Technologies NE B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Prodrive Technologies NE B.V.
+
 ## What you get
 
 One device per charger with:
